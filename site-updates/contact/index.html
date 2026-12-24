@@ -87,10 +87,10 @@
         <div>
           <div class="quote-form-box" style="box-shadow:none;padding:0;">
             <h2 style="font-size:1.4rem;margin-bottom:1.25rem;">Get Your Free Quote</h2>
-            <form action="#" method="POST" novalidate>
+            <form action="#" method="POST" data-quote-form>
               <div class="form-group">
                 <label for="contact-name">Full Name <span aria-hidden="true">*</span></label>
-                <input type="text" id="contact-name" name="full_name" placeholder="Jane Smith" required autocomplete="name">
+                <input type="text" id="contact-name" name="name" placeholder="Jane Smith" required autocomplete="name">
               </div>
               <div class="form-group">
                 <label for="contact-phone">Phone Number <span aria-hidden="true">*</span></label>
@@ -102,9 +102,10 @@
               </div>
               <div class="form-group">
                 <label for="contact-project">Tell us about your project <span aria-hidden="true">*</span></label>
-                <textarea id="contact-project" name="project_details" rows="5" placeholder="Describe what you need removed, approximately how much, and where it's located..." required></textarea>
+                <textarea id="contact-project" name="project" rows="5" placeholder="Describe what you need removed, approximately how much, and where it's located..." required></textarea>
               </div>
               <button type="submit" class="form-submit">Request My Free Quote &rarr;</button>
+              <noscript><p>Please call us at <a href="tel:+18436428417">(843) 642-8417</a> for a quote.</p></noscript>
             </form>
             <p class="form-note" style="text-align:left;margin-top:0.75rem;">Thanks! We'll be in touch within 1 business day.</p>
           </div>
@@ -220,5 +221,6 @@
     </div>
   </footer>
 
+  <script src="../js/quote-form.js?v=1"></script>
 </body>
 </html>

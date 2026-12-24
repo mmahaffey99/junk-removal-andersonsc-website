@@ -81,12 +81,7 @@
         </div>
         <div class="quote-form-box" role="complementary" aria-label="Free quote form">
           <h2>Get a Free Quote &mdash; Takes 30 Seconds</h2>
-          <!--
-            FORM ACTION NOTE: Update the 'action' attribute below to match your form
-            handler (e.g., Formspree endpoint, contact page, or other service).
-            The form fields and styling are correct — only the action needs to be verified.
-          -->
-          <form action="#" method="POST">
+          <form action="#" method="POST" data-quote-form>
             <div class="form-group">
               <label for="name">Full Name</label>
               <input type="text" id="name" name="name" placeholder="Your full name" required>
@@ -107,6 +102,7 @@
               <button type="submit" class="btn btn-primary">Request My Free Quote &rarr;</button>
             </div>
             <p class="form-note">We respond within 1 business day. No obligation.</p>
+            <noscript><p>Please call us at <a href="tel:+18436428417">(843) 642-8417</a> for a quote.</p></noscript>
           </form>
         </div>
       </div>
@@ -304,5 +300,6 @@
       <span>Serving Anderson, Clemson, Seneca, Easley, Belton, Williamston, Pendleton, Iva &amp; Walhalla, SC</span>
     </div>
   </footer>
+  <script src="js/quote-form.js?v=1"></script>
 </body>
 </html>
