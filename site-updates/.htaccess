@@ -1,0 +1,4 @@
+# Send every visitor to the www address so Google sees one copy of each page
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^andersonjunkremovalpros\.com$ [NC]
+RewriteRule ^(.*)$ https://www.andersonjunkremovalpros.com/$1 [R=301,L]
