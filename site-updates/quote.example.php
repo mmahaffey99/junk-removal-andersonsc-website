@@ -45,7 +45,11 @@ $email   = one_line(field($in, 'email', 150));
 $project = field($in, 'project', 5000);
 $page    = one_line(field($in, 'page', 200));
 
-if ($name === '' || $phone === '' || $project === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+if ($name === '' || $phone === '' || $project === '') {
+    finish(422, false);
+}
+// Email is optional — only validate format if one was provided.
+if ($email !== '' && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
     finish(422, false);
 }
 
